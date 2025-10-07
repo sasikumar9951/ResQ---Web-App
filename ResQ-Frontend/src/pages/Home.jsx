@@ -101,7 +101,7 @@ const Home = () => {
       });
 
       // Call backend to send SMS
-      await fetch("http://localhost:3001/send-alert", {
+      await fetch("https://resq-backend-fl2k.onrender.com/send-alert", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
